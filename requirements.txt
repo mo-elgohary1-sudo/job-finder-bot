@@ -1,0 +1,12 @@
+# Job Finder Telegram Bot - Requirements
+
+# Core bot functionality
+python-telegram-bot==20.7
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# Development
+# pytest==7.4.3
+
+# Optional: for more advanced scheduling
+# APScheduler==3.10.4
